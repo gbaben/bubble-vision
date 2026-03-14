@@ -1,0 +1,5 @@
+{
+  "name": "Bubble Vision",
+  "description": "An interactive computer vision game where you pop bubbles using your hands via webcam tracking.",
+  "requestFramePermissions": ["camera"]
+}
